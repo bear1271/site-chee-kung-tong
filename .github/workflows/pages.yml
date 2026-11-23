@@ -7,6 +7,9 @@ on:
       - .github/workflows/pages.yml
       - data/historical_maps/manifest.json
       - scripts/build-site.cjs
+      - scripts/test_catalogue_search.cjs
+      - package.json
+      - package-lock.json
       - site/candidate/**
       - site/dist/**
   workflow_dispatch:
@@ -30,6 +33,12 @@ jobs:
         uses: actions/configure-pages@983d7736d9b0ae728b81ab479565c72886d7745b # v5
       - name: Verify the static release
         run: node scripts/build-site.cjs --check
+      - name: Install browser test dependencies
+        run: npm ci
+      - name: Install Chromium
+        run: npx playwright install --with-deps chromium
+      - name: Run browser regression tests
+        run: npm test
       - name: Package the static site
         uses: actions/upload-pages-artifact@7b1f4a764d45c48632c6b24a0339c27f5614fb0b # v4
         with:

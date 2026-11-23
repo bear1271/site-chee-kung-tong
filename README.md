@@ -18,6 +18,18 @@ A catalog number comes from the source workbook and can repeat. A local record I
 
 ## Rebuild and verify
 
+The repository contains the public release and the code needed to reproduce it:
+
+| Path | Purpose |
+| --- | --- |
+| `data/` | Public reference data, source manifests, and reviewed historical-place registry |
+| `site/candidate/` | Editable interface source |
+| `site/dist/` | Generated and published site |
+| `scripts/` | Build and validation tools |
+| `.github/workflows/` | Publication workflow |
+
+Edit the interface source or public data as appropriate, rebuild the site, and run the checks below before publishing. Do not edit generated interface files directly. Materials outside the approved public release belong in an untracked local archive or working directory.
+
 The released catalog and gazetteer payloads are the inputs for the public build. They preserve source wording and stable identifiers. The source workbook and the internal SQLite editing database are maintained separately. The following commands rebuild and check the public interface from the included data.
 
 ```sh
