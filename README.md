@@ -6,7 +6,7 @@ The project is created by Green Wang, advised by librarian Jianye He.
 
 ## Open the archive
 
-**[Open the live catalog](https://bear1271.github.io/Chee-Kung-Tong-Archive/)** · [English](https://bear1271.github.io/Chee-Kung-Tong-Archive/?lang=en)
+**[Open the live catalog](https://bear1271.github.io/site-chee-kung-tong/)** · [English](https://bear1271.github.io/site-chee-kung-tong/?lang=en)
 
 Clone or download this repository and open [site/dist/index.html](site/dist/index.html) in a browser. On Windows, double-click [Open Archive.cmd](Open%20Archive.cmd). The catalog and maps are included. Following a link to a library record requires internet access.
 
